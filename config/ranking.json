@@ -1,0 +1,5 @@
+{
+  "model_version": "hybrid-v1.0-tfidf",
+  "weights": {"mandatory": 0.55, "preferred": 0.20, "text": 0.15, "experience": 0.10},
+  "guardrail": {"min_mandatory_coverage": 0.5, "capped_score": 55.0}
+}
